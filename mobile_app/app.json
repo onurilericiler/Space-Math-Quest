@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Space Math Quest",
+    "slug": "math-quest-mobile",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "android": {
+      "package": "com.anonymous.mathquestmobile"
+    }
+  }
+}

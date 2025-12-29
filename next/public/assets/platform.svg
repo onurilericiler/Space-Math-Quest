@@ -1,0 +1,12 @@
+<svg width="120" height="20" viewBox="0 0 120 20" xmlns="http://www.w3.org/2000/svg">
+    <!-- Platform base -->
+    <rect x="0" y="0" width="120" height="20" fill="#546e7a" stroke="#37474f" stroke-width="2"/>
+    
+    <!-- Metallic shine -->
+    <rect x="0" y="0" width="120" height="6" fill="#78909c" opacity="0.5"/>
+    
+    <!-- Blue accent lights -->
+    <circle cx="20" cy="10" r="3" fill="#2196f3"/>
+    <circle cx="60" cy="10" r="3" fill="#2196f3"/>
+    <circle cx="100" cy="10" r="3" fill="#2196f3"/>
+</svg>

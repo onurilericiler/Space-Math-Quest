@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+!.agent/
+doc
+mobile_app/.expo
+mobile_app/node_modules
+mobile_app/android
+next/node_modules
+next/.next
+dist
+dist-ssr
+*.local
+*.zip
+*.apk
+.kilocode
+zip_project.py
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

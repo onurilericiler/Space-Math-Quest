@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" fill="#0f172a"/>
+  
+  <!-- Stars -->
+  <circle cx="200" cy="150" r="10" fill="white" opacity="0.8"/>
+  <circle cx="800" cy="300" r="8" fill="white" opacity="0.6"/>
+  <circle cx="150" cy="800" r="12" fill="white" opacity="0.7"/>
+  <circle cx="900" cy="900" r="10" fill="white" opacity="0.8"/>
+  <circle cx="500" cy="100" r="6" fill="white" opacity="0.5"/>
+  <circle cx="900" cy="150" r="15" fill="white" opacity="0.9"/>
+  
+  <!-- Spaceship (scaled and centered) -->
+  <g transform="translate(256, 150) scale(8)">
+    <path d="M32 4L12 56H52L32 4Z" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+    <path d="M32 4L24 56H40L32 4Z" fill="#60A5FA" />
+    <rect x="28" y="56" width="8" height="4" fill="#F59E0B" />
+  </g>
+</svg>
